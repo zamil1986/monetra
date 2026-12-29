@@ -1,13 +1,13 @@
 import type { MetadataRoute } from "next";
 
 /**
- * Makes Monetra installable to the home screen on Android and iPhone (PRD 2.2).
+ * Makes Monetri installable to the home screen on Android and iPhone (PRD 2.2).
  * Manifest only: no service worker, nothing cached, online-only (ADR 0005).
  */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Monetra",
-    short_name: "Monetra",
+    name: "Monetri",
+    short_name: "Monetri",
     description: "Track income, expenses and transfers across your wallets.",
     id: "/",
     start_url: "/",

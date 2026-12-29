@@ -30,7 +30,7 @@ class _MonetraAppState extends ConsumerState<MonetraApp> {
     // Every screen reads its Bahasa from this locale (ui/l10n.dart); Material's own texts follow too.
     final language = ref.watch(languageProvider).value ?? deviceLanguage();
     return MaterialApp.router(
-      title: 'Monetra',
+      title: 'Monetri',
       locale: Locale(language),
       supportedLocales: const [Locale('en'), Locale('id')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,

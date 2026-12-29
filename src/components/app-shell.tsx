@@ -70,7 +70,7 @@ export function AppShell({
           <Sidebar collapsible="icon" className="border-r-0 [&_:focus-visible]:outline-yellow">
             <SidebarHeader className="px-3.5 pt-[22px] pb-[22px] group-data-[collapsible=icon]:px-2">
               <Link className={cx(wordmark, "px-2.5 text-[28px] group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:text-center")} href="/dashboard" aria-label={t("nav.homeLink")}>
-                <span className={hideInRail}>MONETRA</span>
+                <span className={hideInRail}>MONETRI</span>
                 <span className="hidden group-data-[collapsible=icon]:inline">M</span>
                 <b>.</b>
               </Link>
@@ -140,7 +140,7 @@ export function AppShell({
             {/* Phone: cobalt band on top */}
             {/* Installed on iPhone the status bar is translucent, so the band grows under it by the notch height. */}
             <header className="sticky top-0 z-20 flex h-[calc(52px+env(safe-area-inset-top))] items-center justify-between bg-cobalt px-4 pt-[env(safe-area-inset-top)] text-white md:hidden [&_:focus-visible]:outline-yellow">
-              <Link className={cx(wordmark, "text-2xl")} href="/dashboard" aria-label={t("nav.homeLink")}>MONETRA<b>.</b></Link>
+              <Link className={cx(wordmark, "text-2xl")} href="/dashboard" aria-label={t("nav.homeLink")}>MONETRI<b>.</b></Link>
               <Link
                 className="inline-grid size-10 place-items-center rounded-full no-underline"
                 href="/settings"

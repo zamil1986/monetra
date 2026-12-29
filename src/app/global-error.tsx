@@ -16,7 +16,7 @@ export default function GlobalError({ retry }: { error: unknown; retry: () => vo
         <div className="h-14 bg-cobalt" aria-hidden />
         <main className="max-w-[560px] px-4 pt-8 md:px-8">
           <div role="alert" className="border-t-2 border-ink pt-4">
-            <h1 className={h1}>Monetra gagal dimuat · Monetra didn&apos;t load</h1>
+            <h1 className={h1}>Monetri gagal dimuat · Monetri didn&apos;t load</h1>
             <p className="mt-3 text-[17px]">Tidak ada yang hilang dari yang sudah disimpan. Nothing you saved is lost.</p>
             <div className="mt-6 flex flex-wrap gap-2.5">
               <button type="button" className={buttonClass("primary", "lg")} onClick={() => retry()}>Coba lagi · Try again</button>

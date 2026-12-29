@@ -22,7 +22,7 @@ class AuthScaffold extends StatelessWidget {
           child: ListView(padding: const EdgeInsets.fromLTRB(20, 32, 20, 32), children: [
             Row(children: [
               Expanded(
-                child: Text.rich(TextSpan(text: 'MONETRA', children: const [TextSpan(text: '.', style: TextStyle(color: C.yellow))]),
+                child: Text.rich(TextSpan(text: 'MONETRI', children: const [TextSpan(text: '.', style: TextStyle(color: C.yellow))]),
                     style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: context.c.cobaltInk)),
               ),
               // Before signing in the Bahasa follows the phone; picking one here is kept and used at sign-up.

@@ -13,9 +13,9 @@ import "./globals.css";
 const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo" });
 
 export const metadata: Metadata = {
-  title: { default: "Monetra", template: "%s · Monetra" },
+  title: { default: "Monetri", template: "%s · Monetri" },
   // iPhone home-screen install: full screen, white status text over the cobalt band.
-  appleWebApp: { capable: true, title: "Monetra", statusBarStyle: "black-translucent" },
+  appleWebApp: { capable: true, title: "Monetri", statusBarStyle: "black-translucent" },
 };
 export const viewport: Viewport = {
   width: "device-width",

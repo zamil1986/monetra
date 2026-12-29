@@ -34,9 +34,9 @@ class DashboardScreen extends ConsumerWidget {
       // The wordmark as the web sets it: condensed, heavy, with the yellow full stop.
       appBar: AppBar(
         title: Semantics(
-          label: 'Monetra',
+          label: 'Monetri',
           excludeSemantics: true,
-          child: Text.rich(TextSpan(text: 'MONETRA', style: fig(26, color: Colors.white, weight: 900), children: [
+          child: Text.rich(TextSpan(text: 'MONETRI', style: fig(26, color: Colors.white, weight: 900), children: [
             TextSpan(text: '.', style: fig(26, color: C.yellow, weight: 900)),
           ])),
         ),
